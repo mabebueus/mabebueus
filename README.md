@@ -1,6 +1,6 @@
 ![](Assets/logo.png)
 
-# ArcticTraining
+# mabebueus
 
 A tool aimed to increase Swift code quality, by checking for conformance to code metrics.
 
